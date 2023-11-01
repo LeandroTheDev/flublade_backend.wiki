@@ -1,5 +1,5 @@
 ## Creating A New World
-This will teach you how to make the server create a new world in database to you edit it
+This will teach you how to make the server create and load a new world in database to you edit it
 
 - Create a new js file named with your world name in ``database/worlds/newworld.js``
 
