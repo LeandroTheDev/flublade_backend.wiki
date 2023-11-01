@@ -52,7 +52,7 @@ worlds.push(newworld);
 The world can be changed through the database in attributes section, by the recomendation is good to you to make a new column for each attribute you add in the world, add a good identification to easily know what column will do, also if you are crazy you can do everthing in a single column.
 
 ### Attributes
-All attributes can be reapeated.
+All attributes can be reapeated, this means you need to put a number after the attribute ``setTiles0``
 
 - [setTiles](https://github.com/LeandroTheDev/flublade_backend/wiki/_new#settiles)
 
@@ -71,7 +71,7 @@ Allows you to specific the tiles in the world
 
 > collide: false if player can go throught the tile
 ```
-{
+"setTiles0": {
   "startCoordinates": [1220,1500],
   "collide": false,
   "tiles": [[1,1,1],[1,1],[1,1,1]]
