@@ -56,17 +56,24 @@ All attributes can be reapeated.
 
 - [setTiles](https://github.com/LeandroTheDev/flublade_backend/wiki/_new#settiles)
 
+- [setEntity]()
+
+- [setInteraction]()
+
 
 ## Attributes Structury
 
 ### setTiles
 Allows you to specific the tiles in the world
-> startCoordinates will tell the server what the coordinates to tiles to be appear
+> startCoordinates: will tell the server what the coordinates to tiles to be appear
 
-> tiles specifies what the tile will be show, 0 means empty space and will not overwrite others tiles
+> tiles: specifies what the tile will be show, 0 means empty space and will not overwrite others tiles
+
+> collide: false if player can go throught the tile
 ```
 {
   "startCoordinates": [1220,1500],
+  "collide": false,
   "tiles": [[1,1,1],[1,1],[1,1,1]]
 }
 ```
