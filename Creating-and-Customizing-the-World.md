@@ -1,0 +1,69 @@
+## Creating A New World
+This will teach you how to make the server create a new world in database to you edit it
+
+- Create a new js file named with your world name in ``database/worlds/newworld.js``
+
+![image](https://github.com/LeandroTheDev/flublade_backend/assets/106118473/1c301766-f170-40b9-8994-4941534d4115)
+
+- Add this entire code for creating a new table in flublade_worlds on your database
+```
+//Dependencies
+const Sequelize = require('sequelize');
+const { worldDatabase } = require('../../start-server');
+
+//Database tables
+const world = worldDatabase.define('newworld', {
+    id: {
+        type: Sequelize.INTEGER,
+        autoIncrement: true,
+        allowNull: false,
+        primaryKey: true
+    },
+    identification: {
+        type: "varchar(500)",
+        defaultValue: "I am Visual Only"
+    },
+    attribute: {
+        type: "longtext",
+        allowNull: false,
+        defaultValue: "{}"
+    }
+}, {
+    //Disable defaults from sequelize
+    timestamps: false,
+    createdAt: false,
+    updatedAt: false,
+});
+
+//Create table if not exists
+worldDatabase.sync();
+
+//Exports globally
+module.exports = worldDatabase;
+```
+- Configure your world in the world.js file located in ``database/worlds/world.js``
+```
+//Load my new world
+const newworld = require('./newworld');
+worlds.push(newworld);
+```
+
+## Database Structury
+The world can be changed through the database in attributes section, by the recomendation is good to you to make a new column for each attribute you add in the world, add a good identification to easily know what column will do, also if you are crazy you can do everthing in a single column.
+
+### Attributes
+All attributes can be reapeated.
+
+- [setTiles](https://github.com/LeandroTheDev/flublade_backend/wiki/_new#settiles)
+
+
+## Attributes Structury
+
+### setTiles
+Allows you to specific the tiles in the world, startCoordinates will tell the server what the coordinates to tiles to be appear
+```
+{
+  "startCoordinates": [1220,1500]
+  "tiles": [[1,1,1],[1,1],[1,1,1]] // 0 Means empty space and will not overwrite others tiles
+}
+```
