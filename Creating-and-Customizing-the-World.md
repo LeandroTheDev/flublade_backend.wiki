@@ -69,12 +69,10 @@ Allows you to specific the tiles in the world
 
 > tiles: specifies what the tile will be show, must contain a map 15x15
 
-> collide: false if player can go throught the tile
 ```
 {
   "setTiles0": {
     "chunkCoordinate": [0,0],
-    "collide": false,
     "tiles": [
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
@@ -95,7 +93,6 @@ Allows you to specific the tiles in the world
   },
 "setTiles1": {
     "chunkCoordinate": [0,1],
-    "collide": false,
     "tiles": [
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
