@@ -70,6 +70,7 @@ Allows you to specific the tiles in the world
 > tiles: specifies what the tile will be show, must contain a map 15x15
 
 ```
+//FULL EXAMPLE
 {
   "setTiles0": {
     "chunkCoordinate": "0,0",
