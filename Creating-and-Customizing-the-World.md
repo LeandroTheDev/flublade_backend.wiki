@@ -76,8 +76,8 @@ Allows you to specific the tiles in the world
 {
   "setTiles0": {
     "chunkCoordinate": "0,0",
-    "namePlate": "My World",
-    "title": [
+    "title": "My World",
+    "tiles": [
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
@@ -97,7 +97,8 @@ Allows you to specific the tiles in the world
   },
 "setTiles1": {
     "chunkCoordinate": "0,1",
-    "title": [
+    "title": "My World",
+    "tiles": [
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
       [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
