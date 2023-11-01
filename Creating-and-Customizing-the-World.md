@@ -63,7 +63,7 @@ All attributes can be reapeated.
 Allows you to specific the tiles in the world, startCoordinates will tell the server what the coordinates to tiles to be appear
 ```
 {
-  "startCoordinates": [1220,1500]
+  "startCoordinates": [1220,1500],
   "tiles": [[1,1,1],[1,1],[1,1,1]] // 0 Means empty space and will not overwrite others tiles
 }
 ```
