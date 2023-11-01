@@ -67,7 +67,7 @@ All attributes can be reapeated, this means you need to put a number after the a
 Allows you to specific the tiles in the world
 > chunkCoordinate: will tell the server what the coordinates to tiles to be appear
 
-> tiles: specifies what the tile will be show, must contain a map 15x15
+> tiles: specifies what the tile will be show, must contain a map 15x15, the number 0 means to not overwrite, that allows the user to overwrite a chunk, the chunk order to be load is in the world.js file in ``database/worlds/world.js``
 
 ```
 //FULL EXAMPLE
