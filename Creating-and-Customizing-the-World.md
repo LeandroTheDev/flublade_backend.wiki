@@ -60,10 +60,12 @@ All attributes can be reapeated.
 ## Attributes Structury
 
 ### setTiles
-Allows you to specific the tiles in the world, startCoordinates will tell the server what the coordinates to tiles to be appear
+Allows you to specific the tiles in the world
+> startCoordinates will tell the server what the coordinates to tiles to be appear
+> tiles specifies what the tile will be show, 0 means empty space and will not overwrite others tiles
 ```
 {
   "startCoordinates": [1220,1500],
-  "tiles": [[1,1,1],[1,1],[1,1,1]] // 0 Means empty space and will not overwrite others tiles
+  "tiles": [[1,1,1],[1,1],[1,1,1]]
 }
 ```
