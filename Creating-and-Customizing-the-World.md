@@ -47,7 +47,7 @@ module.exports = worldDatabase;
 const newworld = require('./newworld');
 worlds.push(newworld);
 ```
-
+- Start the server
 ## Database Structury
 The world can be changed through the database in attributes section, by the recomendation is good to you to make a new column for each attribute you add in the world, add a good identification to easily know what column will do, also if you are crazy you can do everthing in a single column.
 
