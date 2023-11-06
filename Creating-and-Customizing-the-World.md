@@ -1,9 +1,9 @@
 ## Creating A New World
 This will teach you how to make the server create and load a new world in database to you edit it
 
-- Create a new js file named with your world name in ``database/worlds/newworld.js``
+- Create a new js file named with your world name in ``database/worlds/mynewworld.js``
 
-![image](https://github.com/LeandroTheDev/flublade_backend/assets/106118473/1c301766-f170-40b9-8994-4941534d4115)
+![image](https://github.com/LeandroTheDev/flublade_backend/assets/106118473/769a13c5-b3f8-445f-816b-dc1fb0ab9598)
 
 - Add this entire code for creating a new table in flublade_worlds on your database
 ```
@@ -44,10 +44,11 @@ module.exports = worldDatabase;
 - Configure your world in the world.js file located in ``database/worlds/world.js``
 ```
 //Load my new world
-const newworld = require('./newworld');
-worlds.push(newworld);
+const mynewworld = require('./mynewworld');
+worlds.push(mynewworld);
 ```
 - Start the server
+- After fully started the server close and edit your world in database
 ## Database Structury
 The world can be changed through the database in attributes section, by the recomendation is good to you to make a new column for each attribute you add in the world, add a good identification to easily know what column will do, also if you are crazy you can do everthing in a single column.
 
