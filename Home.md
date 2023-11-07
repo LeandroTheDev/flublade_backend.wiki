@@ -1,4 +1,4 @@
-Welcome to Flublade Server Wiki, here you will find a lot of tutorial for hosting a creating your server
+Welcome to the Flublade Server Wiki, here you will find a lot of tutorial for hosting a creating your server
 
 
 ### World
