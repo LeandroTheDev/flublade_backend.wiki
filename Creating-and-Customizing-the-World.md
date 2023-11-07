@@ -68,11 +68,11 @@ The attributes column is a [JSON](https://www.json.org/json-en.html) and can be 
 
 ### setTiles
 Allows you to specific the tiles in the world
-> chunkCoordinate: will tell the server what the coordinates to tiles to be appear
+> chunkCoordinate: will tell the server what the coordinates to tiles to be appear ``Required``
 
 > title: Shows a title when the players enter in the chunk, empty strings means no text or not overwrite previous chunk text
 
-> tiles: specifies what the tile will be show, must contain a map 15x15, the number 0 means to not overwrite, that allows the user to overwrite a specific tiles in chunks, the chunk order to be load is in the world.js file in ``database/worlds/world.js``
+> tiles: specifies what the tile will be show, must contain a map 15x15, the number 0 means to not overwrite, that allows the user to overwrite a specific tiles in chunks, the chunk order to be load is in the world.js file in ``database/worlds/world.js`` ``Required``
 
 ``Full Example``
 ```
