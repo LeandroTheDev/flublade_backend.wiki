@@ -148,3 +148,24 @@ TO DO
 ```
 TO DO
 ```
+
+``Full Example``
+```
+{
+  "name": "Custom Entity",
+  "coordinate": "10,15",
+  "spawnTimer": 1000,
+  "type": "friendly",
+  "drop": {
+    "wooden_sword0" {
+      "chance": 0.8,
+      "quantityMin": 1,
+      "quantityMax": 2,
+    }
+  }
+  "trainerType": "berserk",
+  "talk": {
+    "greetings0": "language_example_greetings0"
+  }
+}
+```
