@@ -127,13 +127,14 @@ Add new entity to the world spawn, such as enemy or friendly, can also have ques
 
 > name: defines the name of entity ``Required``
 
-> coordinate: defines the position in X and Y ``Required``
+> coordinate: defines the position in X and Y, example: "201,22" ``Required``
 
 > spawnTimer: in seconds, tell the server the timer to respawn the entity after dead. ``Default: 1000``
 
-> type: will tell if hes is a "agressive","neutral","passive","friendly", the agressive will always want to attack the play, the neutral will need for the player action first for attack, the passive is a special entity that can be interact and drops the loot, the friendly is a talkable and interactive entity. ``Default: "friendly``
+> type: will tell if hes is a "agressive","neutral","passive","friendly", the agressive will always want to attack the play, the neutral will need for the player action first for attack, the passive is a special entity that can be interact and drops the loot, the friendly is a talkable and interactive entity. ``Default: "friendly"``
 
 > drop: drop specific itens for the entity. ``Default: "{}"``
+
 ``Drop Example``
 ```
 TO DO
@@ -142,6 +143,7 @@ TO DO
 > trainerType: if the entity is a trainer player can interact with him to train and learn new skills, "archer","assasin","bard","beastmaster","berserk","druid","mage","paladin","priest","trickmagician","weaponsmith","witch". ``Default: "none"``
 
 > talk: defines the talks for the entity. ``Default: "{}"``
+
 ``Talk Example``
 ```
 TO DO
