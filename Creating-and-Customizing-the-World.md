@@ -121,3 +121,24 @@ Allows you to specific the tiles in the world
   }
 }
 ```
+
+### setEntity
+Add new entity to the world spawn, such as enemy or friendly, can also have quests and static talks
+
+> name: defines the name of entity ``Required``
+
+> type: will tell if hes is a "agressive","neutral","passive","friendly", the agressive will always want to attack the play, the neutral will need for the player action first for attack, the passive is a special entity that can be interact and drops the loot, the friendly is a talkable and interactive entity.
+
+> drop: drop specific itens for the entity, if not declarated the entity will not drop anything after dead
+``Drop Example``
+```
+TO DO
+```
+
+> trainerType: if the entity is a trainer player can interact with him to train and learn new skills, "archer","assasin","bard","beastmaster","berserk","druid","mage","paladin","priest","trickmagician","weaponsmith","witch".
+
+> talk: defines the talks for the entity
+``Talk Example``
+```
+TO DO
+```
