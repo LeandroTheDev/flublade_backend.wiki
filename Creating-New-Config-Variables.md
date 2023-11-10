@@ -1,6 +1,6 @@
 To add a new config variable in the config-server.txt you can simple edit the ``load-config.js`` on the root page of the server`.
 
-``const archive``, this is the txt that will be created when doesnt exist, in this giant string you can add your new variables see the example:
+``const archive``, this is the txt that will be created if doesnt exist, in this giant string you can add your new variables see the example:
 ``New Variable Example``
 ```
 ...
